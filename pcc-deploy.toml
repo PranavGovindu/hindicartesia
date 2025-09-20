@@ -1,6 +1,7 @@
-agent_name = "quickstart"
-image = "your_username/quickstart:0.1"
-secret_set = "quickstart-secrets"
+agent_name = "cartesia-hindi-endtoend"
+image = "pranav2722/cartesia-hindi-endtoend:latest"
+secret_set = "cartesia-hindi-endtoend-secrets"
 
 [scaling]
-	min_agents = 1
+	min_agents = 0
+	max_agents = 1
